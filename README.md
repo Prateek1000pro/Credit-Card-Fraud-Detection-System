@@ -32,3 +32,7 @@ The system analyzes transaction details and predicts whether the transaction is 
 
 ```bash
 pip install -r requirements.txt
+
+
+
+Credit Card CSV Link - https://drive.google.com/file/d/1t7ktIYhwP2qzUnQ3RXca9SWIicVYzMuR/view?usp=drive_link
